@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="background">
+        <div class="winner" id="o-wins">
+            <div id="o">O</div>
+            <div class="wins">Wins!!</div>
+            <div class="ctrl">'Ctrl+R' to restart</div>
+        </div>
+        <div class="winner" id="x-wins">
+            <div id="x">X</div>
+            <div class="wins">Wins!!</div>
+            <div class="ctrl">'Ctrl+R' to restart</div>
+        </div>
+        <div class="winner" id="draw-wins">
+            <div id="draw">DRAW!!</div>
+            <div class="ctrl">'Ctrl+R' to restart</div>
+        </div>
+        <div id="grid">
+            <div id="row0" class="row-line"></div>
+            <div id="row1" class="row-line"></div>
+            <div id="row2" class="row-line"></div>
+            <div id="col0" class="col-line"></div>
+            <div id="col1" class="col-line"></div>
+            <div id="col2" class="col-line"></div>
+            <div id="left-diag"></div>
+            <div id="right-diag"></div>
+            <div id="box00" class="box"></div>
+            <div id="box01" class="box"></div>
+            <div id="box02" class="box"></div>
+            <div id="box10" class="box"></div>
+            <div id="box11" class="box"></div>
+            <div id="box12" class="box"></div>
+            <div id="box20" class="box"></div>
+            <div id="box21" class="box"></div>
+            <div id="box22" class="box"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
